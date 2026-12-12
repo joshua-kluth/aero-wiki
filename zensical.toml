@@ -8,7 +8,7 @@ site_name = "Aero Wiki"
 
  repo_url = "https://joshua-kluth.github.io/aero-wiki/"
  repo_name = "joshua-kluth/aero-wiki"
- edit_uri = "edit/main/docs/"
+ edit_uri = "https://github.com/joshua-kluth/aero-wiki/edit/main/docs/"
 
 nav = [
   { "Get started" = "index.md" },
