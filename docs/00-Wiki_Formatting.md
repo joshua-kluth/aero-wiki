@@ -4,7 +4,10 @@ icon: lucide/rocket
 
 # Get started
 
-Welcome to the Aero Wiki, on this page you will find anything everything to do with the formatting of this wiki. It is designed so that anyone can update it as the team progresses, gets new systems and processes. Click the icon in the top right of the page to edit any page. 
+Welcome to the Aero Wiki, on this page you will find anything everything to do with the formatting of this wiki. It is designed so that anyone can update it as the team progresses, gets new systems and processes. 
+
+## Making an edit
+To make an edit to a page click the icon in the top right of the page to edit any page. Sign in to your git hub account and fork the repository. From here you should be able to make changes to the wiki using the formatting outlined below. Once you are finished editing, click commit changes, write an appropriate title and description of the changes requested, then commit and create a pull request. Whoever is maintaining the wiki can now approve the changes and they will go on to the wiki.
 
 For full documentation on the package used to creat this wiki visit [zensical.org](https://zensical.org/docs/).
 
