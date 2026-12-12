@@ -1,14 +1,14 @@
 [project]
 site_url = "https://www.example.com/"
-site_name = "Documentation"
+site_name = "Aero Wiki"
 # site_description = "Your project description"
 # site_author = "Josh Kluth"
 
-# copyright = "Copyright &copy; 2026 Your name"
+ copyright = "Copyright &copy; 2026 Joshua Kluth"
 
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
-# edit_uri = "edit/main/docs/"
+ repo_url = https://joshua-kluth.github.io/aero-wiki/
+ repo_name = "joshua-kluth/aero-wiki"
+ edit_uri = "edit/main/docs/"
 
 nav = [
   { "Get started" = "index.md" },
