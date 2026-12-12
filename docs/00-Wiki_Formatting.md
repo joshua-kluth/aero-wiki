@@ -4,7 +4,7 @@ icon: lucide/rocket
 
 # Get started
 
-Welcome to the Aero Wiki, on this page you will find anything everything to do with the formatting of this wiki. It is designed so that anyone can update it as the team progresses, gets new systems and processes. Click the icon in the top right of the page to edit any page. 
+Welcome to Aero Wiki, on this page you will find anything everything to do with the formatting of this wiki. It is designed so that anyone can update it as the team progresses, gets new systems and processes. Click the icon in the top right of the page to edit any page. 
 
 For full documentation on the package used to creat this wiki visit [zensical.org](https://zensical.org/docs/).
 
