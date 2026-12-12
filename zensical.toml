@@ -2,7 +2,7 @@
 site_url = "https://www.example.com/"
 site_name = "Documentation"
 # site_description = "Your project description"
-# site_author = "Your name"
+# site_author = "Josh Kluth"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
@@ -25,8 +25,8 @@ nav = [
 language = "en"
 features = [
   "announce.dismiss",
-  # "content.action.edit",
-  # "content.action.view",
+  "content.action.edit",
+  "content.action.view",
   "content.code.annotate",
   "content.code.copy",
   "content.code.select",
