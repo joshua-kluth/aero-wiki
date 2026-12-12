@@ -1,12 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://www.example.com/</loc>
+        <loc>https://joshua-kluth.github.io/aero-wiki/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/markdown/</loc>
+        <loc>https://joshua-kluth.github.io/aero-wiki/00-Wiki_Documentation/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/test/</loc>
+        <loc>https://joshua-kluth.github.io/aero-wiki/01-Introduction/</loc>
+      </url>
+      <url>
+        <loc>https://joshua-kluth.github.io/aero-wiki/02-Theory/</loc>
+      </url>
+      <url>
+        <loc>https://joshua-kluth.github.io/aero-wiki/03-Design/</loc>
+      </url>
+      <url>
+        <loc>https://joshua-kluth.github.io/aero-wiki/04-Simulation/</loc>
+      </url>
+      <url>
+        <loc>https://joshua-kluth.github.io/aero-wiki/05-Manufacturing/</loc>
+      </url>
+      <url>
+        <loc>https://joshua-kluth.github.io/aero-wiki/06-Testing/</loc>
       </url>
 </urlset>

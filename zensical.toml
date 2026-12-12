@@ -1,19 +1,20 @@
 [project]
-site_url = "https://www.example.com/"
+site_url = "https://joshua-kluth.github.io/aero-wiki/"
 site_name = "Aero Wiki"
 # site_description = "Your project description"
  site_author = "Josh Kluth"
 
  copyright = "Copyright &copy; 2026 Joshua Kluth"
 
- repo_url = "https://joshua-kluth.github.io/aero-wiki/"
+ repo_url = "https://github.com/joshua-kluth/aero-wiki"
  repo_name = "joshua-kluth/aero-wiki"
  edit_uri = "https://github.com/joshua-kluth/aero-wiki/edit/main/docs/"
 
-nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
-]
+#nav = [
+#  { "Get started" = "index.md" },
+#  { "Markdown in 5min" = "markdown.md" },
+#  { "Test page" = "test.md" },
+#]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
@@ -37,8 +38,8 @@ features = [
   # "navigation.expand",
   "navigation.footer",
   "navigation.indexes",
-  "navigation.instant",
-  "navigation.instant.prefetch",
+  # "navigation.instant",
+  # "navigation.instant.prefetch",
   # "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",
