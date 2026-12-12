@@ -1,5 +1,6 @@
 ---
 icon: lucide/rocket
+title: Wiki formatting
 ---
 
 # Get started

@@ -1,3 +1,4 @@
 ---
-icon: simple/markdown
+icon: lucide/graduation-cap
+title: Theory
 ---
