@@ -16,11 +16,11 @@ The knowledge base for the **ANU Formula Student** aero subteam: how we design, 
 |---|---|
 | How to edit and update the wiki | [Wiki Formatting](00-Wiki_Formatting.md) |
 | Introduction to the aerodynamics team | [Introduction](01-Introduction.md) |
-| Learn the theory that we use to design aero | [Theory](02-Theory.md) |
-| Start creating aerodynamics CAD | [Design](03-Design.md) |
-| Learn to run and analyse the car using CFD | [Simulation](04-Simulation.md) |
-| Create molds and layup parts | [Manufacturing](05-Manufacturing.md) |
-| Testing and validating aerodynamic bodywork | [Testing](06-Testing.md) |
+| Learn the theory that we use to design aero | [Theory](03-Theory.md) |
+| Start creating aerodynamics CAD | [Design](04-Design.md) |
+| Learn to run and analyse the car using CFD | [Simulation](05-Simulation.md) |
+| Create molds and layup parts | [Manufacturing](06-Manufacturing.md) |
+| Testing and validating aerodynamic bodywork | [Testing](07-Testing.md) |
 
 
 ## Contributing
